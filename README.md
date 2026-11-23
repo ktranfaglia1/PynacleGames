@@ -41,7 +41,7 @@ python ConnectFour.py
 ```
 
 - Chess uses PySide6 and `python-chess`; every other game uses PyQt5.
-- Prebuilt executables for Windows, macOS and Linux are on [pynaclegames.org](https://pynaclegames.org/downloads), so you don't need Python just to play.
+- Prebuilt executables for Windows and Linux are on [pynaclegames.org](https://pynaclegames.org/downloads), so you don't need Python just to play.
 
 ## Repository structure
 
@@ -60,7 +60,7 @@ python ConnectFour.py
 - **PyQt5** and **PySide6** for the GUIs and rendering
 - **python-chess** for chess rules
 - **matplotlib** for analysis plots
-- Packaged as standalone executables for Windows, macOS and Linux
+- Packaged as standalone executables for Windows and Linux (macOS is not currently supported)
 
 ## Author
 
