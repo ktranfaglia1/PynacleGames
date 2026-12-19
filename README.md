@@ -65,3 +65,7 @@ python ConnectFour.py
 ## Author
 
 **[Kyle Tranfaglia](https://github.com/ktranfaglia1)**: design and development. Salisbury University, HONR 312 and MATH 390.
+
+## License
+
+[MIT](LICENSE)
